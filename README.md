@@ -1,63 +1,17 @@
 <p align="center">
-  <a href="https://teomanarifakman.pages.dev/tr">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/bento/hero-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="assets/bento/hero-light.png">
-      <img alt="Teoman Arif Akman — Native iOS & macOS products and software systems" src="assets/bento/hero-light.png" width="100%">
-    </picture>
-  </a>
+  <a href="https://teomanarifakman.pages.dev/tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/hero-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/bento/hero-light.png"><img alt="Teoman Arif Akman — Native iOS & macOS products and software systems" src="assets/bento/hero-light.png" width="100%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/tr/app/renewexit/id6783497676?l=tr">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/bento/renewexit-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="assets/bento/renewexit-light.png">
-      <img alt="RenewExit — Free, privacy-first iPhone subscription tracker" src="assets/bento/renewexit-light.png" width="49%">
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://teomanarifakman.pages.dev/tr">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/bento/mavioa-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="assets/bento/mavioa-light.png">
-      <img alt="Mavioa — Earn your time through progress" src="assets/bento/mavioa-light.png" width="49%">
-    </picture>
-  </a>
+  <a href="https://apps.apple.com/tr/app/renewexit/id6783497676?l=tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/renewexit-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/bento/renewexit-light.png"><img alt="RenewExit — Free, privacy-first iPhone subscription tracker" src="assets/bento/renewexit-light.png" width="49.2%"></picture></a>&nbsp;&nbsp;<a href="https://teomanarifakman.pages.dev/tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/mavioa-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/bento/mavioa-light.png"><img alt="Mavioa — Earn your time through progress" src="assets/bento/mavioa-light.png" width="49.2%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/teomanakmn/techdesk">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/bento/techdesk-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="assets/bento/techdesk-light.png">
-      <img alt="TechDesk — Vue + Supabase IT help desk" src="assets/bento/techdesk-light.png" width="49%">
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://teomanarifakman.pages.dev/tr">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/bento/maclet-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="assets/bento/maclet-light.png">
-      <img alt="Maclet — Native macOS productivity hub with Finder integration" src="assets/bento/maclet-light.png" width="49%">
-    </picture>
-  </a>
+  <a href="https://github.com/teomanakmn/techdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/techdesk-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/bento/techdesk-light.png"><img alt="TechDesk — Vue + Supabase IT help desk" src="assets/bento/techdesk-light.png" width="49.2%"></picture></a>&nbsp;&nbsp;<a href="https://teomanarifakman.pages.dev/tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/maclet-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/bento/maclet-light.png"><img alt="Maclet — Native macOS productivity hub with Finder integration" src="assets/bento/maclet-light.png" width="49.2%"></picture></a>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/bento/stack-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/bento/stack-light.png">
-    <img alt="Technologies: Swift, SwiftUI, JavaScript, Vue, Supabase, PostgreSQL, Python, Git, C#" src="assets/bento/stack-light.png" width="63.4%">
-  </picture>
-  &nbsp;
-  <a href="https://teomanarifakman.pages.dev/tr">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/bento/elsewhere-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="assets/bento/elsewhere-light.png">
-      <img alt="Elsewhere: Website, LinkedIn, Medium" src="assets/bento/elsewhere-light.png" width="34.6%">
-    </picture>
-  </a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/stack-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/bento/stack-light.png"><img alt="Technologies: Swift, SwiftUI, JavaScript, Vue, Supabase, PostgreSQL, Python, Git, C#" src="assets/bento/stack-light.png" width="63.5%"></picture>&nbsp;&nbsp;<a href="https://teomanarifakman.pages.dev/tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/elsewhere-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/bento/elsewhere-light.png"><img alt="Elsewhere: Website, LinkedIn, Medium" src="assets/bento/elsewhere-light.png" width="34.9%"></picture></a>
 </p>
 
 <p align="center">
