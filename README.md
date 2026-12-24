@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/tr/app/renewexit/id6783497676?l=tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/renewexit-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/bento/renewexit-light.png"><img alt="RenewExit — Free, privacy-first iPhone subscription tracker" src="assets/bento/renewexit-light.png" width="49.2%"></picture></a>&nbsp;&nbsp;<a href="https://teomanarifakman.pages.dev/tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/mavioa-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/bento/mavioa-light.png"><img alt="Mavioa — Earn your time through progress" src="assets/bento/mavioa-light.png" width="49.2%"></picture></a>
+  <a href="https://apps.apple.com/tr/app/renewexit/id6783497676?l=tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/renewexit-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/bento/renewexit-light.png"><img alt="RenewExit — Free, privacy-first iPhone subscription tracker" src="assets/bento/renewexit-light.png" width="49.2%"></picture></a>&nbsp;&nbsp;<a href="https://apps.apple.com/app/id6821178876"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/mavioa-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/bento/mavioa-light.png"><img alt="Mavioa — Paper-notebook daily planner, habit tracker, and focus timer for iPhone" src="assets/bento/mavioa-light.png" width="49.2%"></picture></a>
 </p>
 
 <p align="center">
@@ -17,6 +17,8 @@
 <p align="center">
   <sub>
     <a href="https://teomanarifakman.pages.dev/tr">Website</a> &nbsp;·&nbsp;
+    <a href="https://apps.apple.com/app/id6821178876">Mavioa (App Store)</a> &nbsp;·&nbsp;
+    <a href="https://github.com/teomanakmn/mavioa-app">Mavioa Showcase</a> &nbsp;·&nbsp;
     <a href="https://apps.apple.com/tr/app/renewexit/id6783497676?l=tr">RenewExit (App Store)</a> &nbsp;·&nbsp;
     <a href="https://github.com/teomanakmn/renewexit-app">RenewExit Showcase</a> &nbsp;·&nbsp;
     <a href="https://github.com/teomanakmn/techdesk">TechDesk</a> &nbsp;·&nbsp;
